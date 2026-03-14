@@ -1,0 +1,23 @@
+{
+  "name": "@yue4u/crosspost",
+  "version": "0.0.1",
+  "description": "sns crosspost",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lab-yue/crosspost.git"
+  },
+  "imports": {
+    "open-graph-scraper": "npm:open-graph-scraper",
+    "@atproto/api": "npm:@atproto/api",
+    "execa": "npm:execa"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "README.md",
+    "src",
+    "dist"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@yue4u/crosspost",
+  "version": "0.0.1",
+  "description": "sns crosspost",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yue4u/crosspost.git"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "pnpm clean && pnpm /build:.*/",
+    "build:tsc": "tsc",
+    "clean": "rm -rf dist",
+    "prepublish": "pnpm build"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "README.md",
+    "src",
+    "dist"
+  ],
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "4.1.0"
+  },
+  "dependencies": {
+    "@atproto/api": "^0.19.3",
+    "execa": "^9.6.1",
+    "open-graph-scraper": "^6.11.0"
+  }
+}
